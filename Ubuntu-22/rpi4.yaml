@@ -1,0 +1,21 @@
+manifest:
+  version: 1
+  repos:
+    - name: edk2
+      url: https://github.com/tianocore/edk2.git
+      branch: master
+    - name: edk2-platforms
+      url: https://github.com/tianocore/edk2-platforms.git
+      branch: master
+    - name: edk2-non-osi
+      url: https://github.com/tianocore/edk2-non-osi.git
+      branch: master
+  combinations:
+    - name: DefaultCombination
+      repos:
+        - name: edk2
+          branch: master
+        - name: edk2-platforms
+          branch: master
+        - name: edk2-non-osi
+          branch: master
